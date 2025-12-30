@@ -1,0 +1,172 @@
+---
+title: Bot Commands Reference
+description: A comprehensive reference for all available commands in CometFall, including syntax, examples, and usage scenarios to help you master bot interactions.
+---
+
+## Overview
+
+CometFall provides a rich set of Telegram bot commands to manage your RPG character, navigate quests, and engage in combat. Start conversations with `/help` to see available options. Commands are case-insensitive and support arguments for customization.
+
+Use these commands directly in your Telegram chat with `@CometFallBot`. Prefix with `/` and add space-separated arguments as needed.
+
+<Callout kind="info">
+  All commands respond within `<5s` and support inline keyboards for quick actions. Prefix with your username if in group chats: `/status @yourusername`.
+</Callout>
+
+## Command Categories
+
+Discover commands by category using the grid below.
+
+<Columns cols={2}>
+  <Card title="Navigation" icon="compass" href="#navigation">
+    Get help and check status.
+  </Card>
+  <Card title="Character" icon="user" href="#character">
+    Manage inventory and levels.
+  </Card>
+  <Card title="Quests & Combat" icon="sword" href="#quests">
+    Join adventures and fight.
+  </Card>
+  <Card title="Advanced" icon="settings" href="#advanced">
+    Customize and report issues.
+  </Card>
+</Columns>
+
+## Basic Navigation Commands
+
+These commands help you orient yourself in CometFall.
+
+| Command | Description | Example |
+|---------|-------------|---------|
+| `/help` | Displays all available commands and quick tips. | `/help` |
+| `/status` | Shows your character's current health, level, and gold. | `/status` |
+
+<Expandable title="Detailed /status Example" default-open="true">
+  Run `/status` to see output like:
+
+  ```
+  Level: 5 | HP: 120/150 | Gold: 250 | XP: 420/500
+  ```
+
+  Use in groups: `/status @playername`.
+</Expandable>
+
+## Character Management
+
+Manage your hero's gear and progression.
+
+<Tabs>
+  <Tab title="/inventory" icon="package">
+    Lists your items with quantities.
+
+    ```
+    /inventory
+    ```
+
+    Response:
+    ```
+    Sword x1 (DMG +10)
+    Potion x3 (HP +50)
+    Gold: 250
+    ```
+
+    <Callout kind="tip">
+      Sell items with `/sell sword`.
+    </Callout>
+  </Tab>
+  <Tab title="/levelup" icon="trending-up">
+    Spend XP to level up (requires 500 XP).
+
+    ```
+    /levelup
+    ```
+
+    Success: `Level up! Now level 6. HP +20, DMG +5.`
+  </Tab>
+</Tabs>
+
+## Quests and Combat Commands
+
+Engage in the core RPG experience.
+
+<Steps>
+  <Step title="Join a Quest" icon="map">
+    ```
+    /joinquest
+    ```
+
+    Choose from active quests via inline buttons: "Dragon Slay" or "Treasure Hunt".
+  </Step>
+  <Step title="Attack in Combat" icon="zap">
+    During quest combat:
+
+    ```
+    /attack dragon
+    ```
+
+    Deals damage based on your gear. Response: `Hit! Dragon HP: 80/200. Your turn.`
+  </Step>
+</Steps>
+
+<CodeGroup tabs="Normal,Group">
+  ```bash
+  /joinquest
+  ```
+  ```bash
+  /joinquest @groupquest
+  ```
+</CodeGroup>
+
+## Advanced Commands
+
+For power users.
+
+<ExpandableGroup>
+  <Expandable title="Customization (/customize)" default-open="true">
+    Personalize your character.
+
+    ```
+    /customize name "Sir DragonSlayer"
+    ```
+
+    Or:
+
+    ```
+    /customize avatar https://example.com/avatar.png
+    ```
+
+    Preview before confirming.
+  </Expandable>
+  <Expandable title="/report for Issues">
+    Report bugs or suggest features.
+
+    ```
+    /report Stuck in quest #123. Cannot attack.
+    ```
+
+    Includes chat ID and timestamp automatically.
+  </Expandable>
+</ExpandableGroup>
+
+## Quick Start Workflow
+
+Follow these steps to get into action:
+
+<Steps>
+  <Step title="1. Start Bot" icon="play">
+    Message `@CometFallBot` with `/help`.
+  </Step>
+  <Step title="2. Check Status" icon="check-circle">
+    Run `/status` to create your character if new.
+  </Step>
+  <Step title="3. Inventory Check" icon="package">
+    Use `/inventory` and equip gear.
+  </Step>
+  <Step title="4. Quest Time" icon="rocket">
+    `/joinquest` and `/attack` to earn XP!
+  </Step>
+</Steps>
+
+<Callout kind="success">
+  Master these commands to reach level 10 in under an hour. Explore [Quickstart](/quickstart) for full setup.
+</Callout>

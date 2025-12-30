@@ -1,0 +1,125 @@
+---
+title: Quick Start Guide
+description: Get up and running with CometFall in minutes by adding the bot to your Telegram and starting your first adventure. This guide covers the initial setup and basic interactions.
+---
+
+## Prerequisites
+
+<Callout kind="info">
+Before starting, ensure you have:
+- A Telegram account (download the app from telegram.org if needed)
+- Access to a Telegram group or private chat for bot interactions
+</Callout>
+
+CometFall works seamlessly across all Telegram platforms. You begin your RPG journey directly in Telegram—no additional apps required.
+
+## Step-by-Step Setup
+
+Follow these steps to add CometFall and launch your first adventure.
+
+<Steps>
+  <Step title="Add the Bot" icon="download">
+    Search for `@CometFallBot` in Telegram's search bar or visit [t.me/CometFallBot](https://t.me/CometFallBot).
+
+    Tap **Start** or **Add to Group** if using in a group chat.
+
+    <Image
+      src="https://example.com/cometfall-add-bot.png"
+      alt="Searching and adding CometFall bot in Telegram"
+      width="400"
+      height="600"
+    />
+  </Step>
+
+  <Step title="Start Your Adventure" icon="play">
+    In the chat with the bot, send the `/start` command.
+
+````bash
+/start
+````
+
+    The bot responds with a welcome message and prompts you to create your character.
+  </Step>
+
+  <Step title="Create Your Character" icon="user">
+    Follow the bot's inline keyboard prompts:
+
+    - Choose your class (Warrior, Mage, Rogue)
+    - Enter your character name
+    - Select starting attributes
+
+    Example interaction:
+
+````bash
+Bot: Choose your class:
+[Warrior] [Mage] [Rogue]
+
+You: (tap Warrior)
+
+Bot: Enter character name:
+You: Arin Stormblade
+````
+
+    Confirm details via the review button.
+  </Step>
+
+  <Step title="Navigate the Menu" icon="menu">
+    Once created, use the main menu commands:
+
+    <Tabs>
+      <Tab title="Explore" icon="map">
+        Send `/explore` to venture into the wilderness and encounter events.
+````bash
+/explore
+````
+      </Tab>
+      <Tab title="Inventory" icon="package">
+        Check gear with `/inventory`.
+````bash
+/inventory
+````
+      </Tab>
+      <Tab title="Stats" icon="bar-chart">
+        View progress via `/stats`.
+````bash
+/stats
+````
+      </Tab>
+    </Tabs>
+
+    Inline buttons provide quick actions without typing.
+  </Step>
+</Steps>
+
+## Your First Quest
+
+After setup, send `/quest` to begin a tutorial quest. Complete challenges like battling goblins or solving riddles to earn XP and loot. Track progress in real-time as the bot updates your profile.
+
+<Callout kind="tip">
+Pro tip: Join a Telegram group and add CometFall for multiplayer raids—invite friends with `/invite @friendusername`.
+</Callout>
+
+## Next Steps
+
+Dive deeper into CometFall's features.
+
+<Columns cols={2}>
+  <Card title="Character Builds" icon="user-check" href="/characters">
+    Optimize your hero with advanced classes and skills.
+  </Card>
+  <Card title="Group Play" icon="users" href="/groups">
+    Set up raids and alliances.
+  </Card>
+  <Card title="Commands Reference" icon="book-open" href="/commands">
+    Full list of bot commands.
+  </Card>
+  <Card title="Troubleshooting" icon="help-circle" href="/troubleshooting">
+    Common issues and fixes.
+  </Card>
+</Columns>
+
+<Expandable title="Advanced: Custom Bot Settings" default-open="false">
+If you're an admin in a group, use `/settings` to configure loot distribution, quest difficulty, and notifications.
+</Expandable>
+
+You're now ready to embark on epic adventures in CometFall! Return to the [Introduction](/introduction) for the full story.

@@ -1,0 +1,144 @@
+---
+title: Changelog
+description: Track the latest updates, bug fixes, and new features added to CometFall. This page lists version history to keep you informed about changes.
+---
+
+## Recent Updates
+
+Stay current with CometFall's development. You receive notifications in your Telegram chat when updates deploy. Review changes below to understand new capabilities and fixes.
+
+<Update label="2024-10-15" description="v1.2.0" tags={["feature", "bugfix"]}>
+
+## New Features
+
+- Introduce guild alliances: Form guilds with `/guild create MyGuild` and invite players via `/guild invite @username`.
+- Add daily quests: Complete tasks like "Defeat 5 goblins" for bonus XP using `/quests daily`.
+
+## Improvements
+
+- Optimize battle calculations for `<50ms` response times during peak hours.
+- Enhance character stats UI with progress bars in inventory view.
+
+## Bug Fixes
+
+- Fix `/battle` command freezing on rare monster encounters.
+- Resolve XP overflow for level 50+ characters.
+
+</Update>
+
+<Update label="2024-09-20" description="v1.1.0" tags={["feature", "improvement"]}>
+
+## New Features
+
+- Launch marketplace: Trade items with `/market buy sword 10` or `/market sell potion 5`.
+- Integrate voice chat events for guild raids.
+
+## Improvements
+
+- Reduce mana costs by 20% for fire spells.
+- Add `/stats` command with detailed breakdowns.
+
+## Bug Fixes
+
+- Correct loot drop rates for boss fights.
+- Patch inventory duplication exploit.
+
+</Update>
+
+<Update label="2024-08-10" description="v1.0.0" tags={["feature", "breaking"]}>
+
+## New Features
+
+- Core RPG mechanics: Level up with `/attack goblin`, explore via `/explore forest`.
+- Character creation: Start with `/start` and choose class (Warrior, Mage, Rogue).
+
+## Breaking Changes
+
+- Updated command syntax from `/fight` to `/battle`.
+
+## Bug Fixes
+
+- Initial stability patches for high-traffic servers.
+
+</Update>
+
+## Upcoming Features
+
+Get a preview of what's next. These enhancements arrive in v1.3.0.
+
+<Columns cols={3}>
+
+<Card title="PvP Arenas" icon="sword" href="#">
+
+  Compete in ranked matches with leaderboards.
+
+</Card>
+
+<Card title="Pet System" icon="heart" href="#">
+
+  Tame and level pets for combat bonuses.
+
+</Card>
+
+<Card title="Cross-Server Guilds" icon="users" href="#">
+
+  Ally with players from other shards.
+
+</Card>
+
+</Columns>
+
+## Known Issues
+
+<Callout kind="alert">
+
+Current limitations include occasional `/guild` sync delays during updates. Restart your chat session if issues persist. Report bugs via `/feedback` with details.
+
+</Callout>
+
+## Stay Updated
+
+Follow these steps to ensure you never miss a release.
+
+<Steps>
+
+<Step title="Enable Notifications" icon="bell">
+
+  Use `/settings notifications on` in your chat.
+
+</Step>
+
+<Step title="Join Announcements" icon="message-circle">
+
+  Start the bot and type `/announce subscribe`.
+
+</Step>
+
+<Step title="Check Versions" icon="check-circle">
+
+  Run `/version` anytime to see your installed update.
+
+</Step>
+
+</Steps>
+
+## Migration Guide
+
+<Expandable title="Upgrading from v1.0.0" default-open="true">
+
+If you used old commands, update your shortcuts:
+
+````bash
+# Old: /fight goblin
+# New: /battle goblin
+````
+
+Review guild data after v1.2.0 for alliance migrations.
+
+</Expandable>
+
+<Callout kind="tip">
+
+Pin this page or bookmark `https://docs.example.com/changelog` for quick access. You benefit from all fixes automatically on bot restart.
+
+</Callout>

@@ -1,0 +1,105 @@
+---
+title: Core Features and Gameplay
+description: Explore the main features of CometFall that power your RPG experience, from character progression to interactive storytelling. Understand how to engage with quests, battles, and community elements.
+---
+
+## Overview
+
+CometFall delivers an immersive Telegram RPG experience where you build characters, embark on quests, battle foes, and connect with others. Start by sending `/start` to your Telegram bot at `@CometFallBot`. You level up through dynamic skill trees, follow branching stories, roll dice in tactical combats, and join guilds for multiplayer events.
+
+<Columns cols={2}>
+  <Card title="Solo Progression" icon="user" href="#character-development">
+    Develop your hero with deep customization.
+  </Card>
+  <Card title="Group Adventures" icon="users" href="#social-features">
+    Team up for epic multiplayer challenges.
+  </Card>
+</Columns>
+
+## Character Development and Skill Trees
+
+Build your character by allocating points into skill trees that unlock abilities and perks. Earn experience from quests and battles to spend on branches like Combat, Magic, or Stealth.
+
+<Steps>
+  <Step title="Create Character" icon="user-plus">
+    Send `/character create Warrior` to begin. Choose a class like Warrior, Mage, or Rogue.
+  </Step>
+  <Step title="Allocate Skills" icon="tree">
+    Use `/skills` to view your tree, then `/skill invest Combat 5` to spend points.
+  </Step>
+  <Step title="View Progress" icon="bar-chart-3">
+    Check stats with `/stats`. Unlock passives at level 10+.
+  </Step>
+</Steps>
+
+<Callout kind="tip">
+  Focus on one branch early for synergy bonuses, like `{Combat > 10}` granting extra damage.
+</Callout>
+
+## Quest System and Story Progression
+
+Quests drive the narrative with choices that branch the story. Accept missions via `/quests` and complete them for loot and XP.
+
+```mermaid
+graph TD
+    A[Start Quest] --> B{Choice?}
+    B -->|Fight| C[Battle]
+    B -->|Talk| D[Dialogue]
+    C --> E[Reward]
+    D --> E
+    E --> F[Next Quest]
+```
+
+<CodeGroup tabs="Active,Completed">
+  ```bash
+  /quests active
+  # Shows: Quest 1 - Slay Goblin (Progress: 3/5)
+  ```
+  ```bash
+  /quests completed
+  # Shows: Quest 1 - Slay Goblin (Reward: 100 XP, Sword)
+  ```
+</CodeGroup>
+
+## Combat Mechanics and Dice Rolls
+
+Engage in turn-based battles using dice rolls for attacks, defenses, and skills. Initiative determines turn order, and critical hits occur on natural 20s.
+
+<Tabs>
+  <Tab title="PvE Battle" icon="sword">
+    Challenge NPCs with `/battle goblin`. Roll d20 + modifiers.
+    
+````bash
+/battle goblin
+# Roll: d20 + Strength 3 = 18 (Hit!)
+# Goblin HP: 10/20
+````
+  </Tab>
+  <Tab title="PvP Duel" icon="zap">
+    Challenge players via `/duel @username`. First to 0 HP loses.
+    
+````bash
+/duel @player123
+# Initiative: You 15 vs Foe 12
+# Your turn: /attack Fireball
+````
+  </Tab>
+</Tabs>
+
+## Social Features: Guilds and Multiplayer Events
+
+Join guilds for shared quests and form parties for raids. Events like world bosses spawn weekly.
+
+<Expandable title="Joining a Guild" default-open="true">
+  Send `/guild join MeteorStrikers` or create one with `/guild create MyGuild`. Contribute to guild XP for ranks and perks.
+</Expandable>
+
+<Expandable title="Multiplayer Events">
+  Participate in `/event raid DragonLair`. Coordinate rolls in group chat.
+</Expandable>
+
+<Callout kind="info">
+  Guilds unlock exclusive quests when membership `{>10}`. Check `/leaderboard` for top players.
+</Callout>
+
+These features interconnect: skills boost quest success, combats yield loot for guilds, and events tie into the main story. Dive deeper in [Quickstart](/quickstart) for setup.
